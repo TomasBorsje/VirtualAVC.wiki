@@ -1,10 +1,12 @@
+# Welcome to the VirtualAVC wiki!
+
 ## Progress Reports
 
 ### Project & Git Setup - Due ~6th June
 Write about how your project setup is going here.
 
 **Tomas:** Had some problems with getting Geany to compile into an .exe but I've got the whole project working now. (5/06)\
-**Rose:** \
+**Rose:** Had some issues with getting the .exe to run during my tutorial got help to get it up and working\
 **Ryan:** \
 **Connor:** 
 
