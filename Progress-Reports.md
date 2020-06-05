@@ -6,7 +6,7 @@
 Write about how your project setup is going here.
 
 **Tomas:** Had some problems with getting Geany to compile into an .exe but I've got the whole project working now. (5/06)\
-**Rose:** Had some issues with getting the .exe to run but during my tutorial I got help to get it working(5/06)\
+**Rose:** Had some issues with getting the .exe to run but during my tutorial I got help to get it working.(5/06)\
 **Ryan:** \
 **Connor:** 
 
