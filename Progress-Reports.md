@@ -1,5 +1,3 @@
-# Welcome to the VirtualAVC wiki!
-
 ## Progress Reports
 
 ### Project & Git Setup - Due ~6th June
