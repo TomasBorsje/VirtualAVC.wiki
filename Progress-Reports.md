@@ -8,7 +8,7 @@ Write about how your project setup is going here.
 **Tomas:** Had some problems with getting Geany to compile into an .exe but I've got the whole project working now. (5/06)\
 **Rose:** Had some issues with getting the .exe to run but during my tutorial I got help to get it working.(5/06)\
 **Ryan:**  I haven't been able to install it properly used both methods to install, I'll go to the tut on tuesday to sort it out (7/06) Got it working now (7/06)\
-**Connor:** 
+**Connor:** doing terribly, still not running the code, going to a tut tomorrow to sort that out. been working on methods to implement once code is working (11/06)\ 
 
 ### Core Code Design & Creation - Due ~10th June
 Write about your progress for this milestone here.
