@@ -14,6 +14,6 @@ Write about how your project setup is going here.
 Write about your progress for this milestone here.
 
 **Tomas:** I've added a utility method getHSV for HSV colour usage. Added the Project tab with tasks.(10/6) Also fixed some bugs with the HSV methods (11/06)\
-**Rose:** \
+**Rose:** I have checked in with the team several times throughout the week to check on progress and setup(11/06)\
 **Ryan:** \
 **Connor:** 
