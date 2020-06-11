@@ -14,7 +14,7 @@ In this test case, the robot encounters the white line it is meant to follow. Wh
 
 ### Results
 
-[__ June] : 
+[11 June] : It 'bounces' along the white line using the waddle method and follows it completely.
 
 ## Test Case: Robot encounters an obstacle
 
@@ -22,4 +22,4 @@ In this test case, the robot encounters an obstacle on the course. What happens?
 
 ### Results
 
-[__ June] : 
+[11 June] : No obstacles encountered yet, atleast in core. More testing required.
