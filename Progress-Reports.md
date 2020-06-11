@@ -13,7 +13,7 @@ Write about how your project setup is going here.
 ### Core Code Design & Creation - Due ~10th June
 Write about your progress for this milestone here.
 
-**Tomas:** I've added a utility method getHSV for HSV colour usage. Added the Project tab with tasks.\
+**Tomas:** I've added a utility method getHSV for HSV colour usage. Added the Project tab with tasks.(10/6) Also fixed some bugs with the HSV methods (11/06)\
 **Rose:** \
 **Ryan:** \
 **Connor:** 
