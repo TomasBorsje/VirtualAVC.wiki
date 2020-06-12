@@ -14,6 +14,13 @@ Most discussion is on a google doc: `https://docs.google.com/document/d/128oOSQ2
 if path is straight: go forward
 if path has right turn and doesn't have left turn: turn right
 else: turn left
+Alternative solution, turn left hierarchy:
+If path has left turn, turn left.
+If no path presented turn around. 
+If no cross section move forward.
+This method was previously used in comp112/comp102 to solve a maze problem and so can be applied to challenge with little changes.
+Note: uses horizontal line detection as previously mentioned.
+
 remember to move the robot forward (75 pixels?) before turning
 * challenge problem: multiple pathways. solution: same as completion but with walls instead of a path hierarchy: 
 if path has walls on both sides but no wall in front: go forward
