@@ -14,7 +14,7 @@ Write about how your project setup is going here.
 Write about your progress for this milestone here.
 
 **Tomas:** I've added a utility method getHSV for HSV colour usage. Added the Project tab with tasks.(10/6) Also fixed some bugs with the HSV methods (11/06) Completed waddle & core code method (11/06)\
-**Rose:** I have checked in with the team several times throughout the week to check on progress and setup(11/06)\
+**Rose:** I have checked in with the team several times throughout the week to check on progress and setup(11/06) Attempted to test the code but couldn't get it to run(12/06)\
 **Ryan:** Setup geany & GitBash, updated our project to this years(8/06), Created Waddle, Magic worm and line gradient methods for the project (10/06). Messed around with search area sizes and efficiency for insight (11/06).\
 **Connor:** coding a simplified version of a P.I.D method. (11/06)
 
