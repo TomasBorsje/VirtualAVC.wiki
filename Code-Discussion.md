@@ -10,11 +10,12 @@ Most discussion is on a google doc: `https://docs.google.com/document/d/128oOSQ2
 
 * completion problem: 90 degree turns. solution: don't only scan a horizontal line in the middle off the photo. also scan vertical lines on either side. then when a vertical line picks up a white line at the same time as the middle line then you can work out the exact distance until the robot needs to turn 90 degrees (I think its 75 pixels from the middle of the image to the middle of the robot)
 
-* completion problem: multiple pathways. solution: always turn left if multiple/no paths are available. hierarchy: 
+* completion problem: multiple pathways. 
+1. solution: always turn left if multiple/no paths are available. hierarchy: 
 if path is straight: go forward
 if path has right turn and doesn't have left turn: turn right
 else: turn left
-Alternative solution, turn left hierarchy:
+2. Alternative solution, turn left hierarchy:
 If path has left turn, turn left.
 If no path presented turn around. 
 If no cross section move forward.
