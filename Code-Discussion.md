@@ -30,3 +30,4 @@ else: turn left
 remember to move the robot forward (75 pixels?) before turning
 * challenge problem: no path. solution: read wall sides either using vertical line same as completion or by using multiple, staggered horizontal lines
 * possible challenge problem: if robot is wobbling camera wont see both walls in one photo. solution: as all directions are 90 degrees, make the robot move straight forward until it sees a wall in front. then make it do a 360 so it can see where every wall is/isn't. then use the turning hierarchy mentioned earlier. and repeat
+*alternate solution: make it hug the left wall always. 
