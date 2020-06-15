@@ -15,6 +15,7 @@ In this test case, the robot encounters the white line it is meant to follow. Wh
 ### Results
 
 [11 June] : It 'bounces' along the white line using the waddle method and follows it completely.
+[15 June] : It follows the line and works its way to the end well. 
 
 ## Test Case: Robot encounters an obstacle
 
