@@ -22,7 +22,7 @@ Write about your progress for this milestone here.
 Write about your progress for this milestone here.
 
 **Tomas:** \
-**Rose:** Was able to test the core code and it worked for me and tested core code in challenge with no edits to see what happened(15/06)\
+**Rose:** Was able to test the core code and it worked for me, tested core code in completion and challenge with no edits to see what happened(15/06)\
 **Ryan:** \
 **Connor:** 
 
