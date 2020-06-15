@@ -16,7 +16,9 @@ In this test case, the robot encounters the white line it is meant to follow. Wh
 
 [11 June] : It 'bounces' along the white line using the waddle method and follows it completely.
 
-[15 June] : It follows the line and works its way to the end well. 
+[15 June] : In core it follows the line and works its way to the end well. 
+
+[15 June] : Tested core code in completion to see what happens, it went round in a loop from the start to the first dead end over and over.
 
 ## Test Case: Robot encounters an obstacle
 
