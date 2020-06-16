@@ -26,4 +26,6 @@ In this test case, the robot encounters an obstacle on the course. What happens?
 
 ### Results
 
-[11 June] : No obstacles encountered yet, atleast in core. More testing required.
+[11 June] : No obstacles encountered yet, at least in core. More testing required.
+
+[16/06] : In core when duck is near the white line it is drawn to the white surrounding the duck, making it become stuck.
