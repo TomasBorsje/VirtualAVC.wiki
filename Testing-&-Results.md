@@ -34,6 +34,8 @@ In this test case, the robot encounters an obstacle on the course. What happens?
 
 [16 June] : In core when duck is near the white line it is drawn to the white surrounding the duck, making it become stuck.
 
+[17 June] : No obstacles encountered yet for completion. More testing required
+
 ## Test Case: Robot starts off the line
 
 In this test case, the robot starts moving when it isn't on the white line. What happens?
@@ -43,3 +45,5 @@ In this test case, the robot starts moving when it isn't on the white line. What
 [16 June] : In core if the robot starts off the white line with the white line still visible in the camera view, it turns and moves towards the white line and then completes the course like normal.
 
 [16 June] : In core if the robot starts off the white line and doesn't have the white line in its camera view, with the same y value as its original starting position, it moves it a straight line and then senses the white on the duck picture and moves towards it.
+
+[17 June] : Not tested yet for completion. Testing required.
