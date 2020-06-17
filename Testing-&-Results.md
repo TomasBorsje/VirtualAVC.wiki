@@ -20,6 +20,10 @@ In this test case, the robot encounters the white line it is meant to follow. Wh
 
 [15 June] : Tested core code in completion to see what happens, it went round in a loop from the start to the first dead end over and over.
 
+[17 June] : Tested Tomas' completion code and the robot went off the maze and kept going at the second intersection.
+
+[17 June] : Tested my (Rose) edits to Tomas' completion code. Didn't work the first 3 times and kept going off the maze at the same place, the second intersection and then kept going off the map. The fourth edit worked and got the robot to the end. More testing is required to make sure the robot does make it to the end more times.
+
 ## Test Case: Robot encounters an obstacle
 
 In this test case, the robot encounters an obstacle on the course. What happens?
