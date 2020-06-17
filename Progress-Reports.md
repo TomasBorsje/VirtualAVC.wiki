@@ -30,6 +30,6 @@ Write about your progress for this milestone here.
 Write about your progress for this milestone here.
 
 **Tomas:** \
-**Rose:** \
+**Rose:** Tested Tomas' completion code and edited it to make it get to the end.(17/06)\
 **Ryan:** \
 **Connor:** 
