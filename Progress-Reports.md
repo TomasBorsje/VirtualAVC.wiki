@@ -21,7 +21,7 @@ Write about your progress for this milestone here.
 ### Extending Code Functionality - Due ~14th June
 Write about your progress for this milestone here.
 
-**Tomas:** \
+**Tomas:** Completion code was almost finished. Will work on it later and merge completion branch.\
 **Rose:** Was able to test the core code and it worked for me, tested core code in completion and challenge with no edits to see what happened(15/06) Tested core code some more, the results are on the testing and results page and wrote the first version of the instructions(16/06)\
 **Ryan:** \
 **Connor:** 
@@ -29,7 +29,7 @@ Write about your progress for this milestone here.
 ### Cleanup - Due ~18th June (Project Due Date)
 Write about your progress for this milestone here.
 
-**Tomas:** \
+**Tomas:** Challenge code is almost complete on the challenge branch. It only needs a few tweaks now for easier turning. Should be done by tomorrow midnight.\
 **Rose:** Tested Tomas' completion code and edited it to make it get to the end.(17/06)\
 **Ryan:** \
 **Connor:** 
