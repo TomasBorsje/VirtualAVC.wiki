@@ -32,4 +32,4 @@ Write about your progress for this milestone here.
 **Tomas:** Challenge code is almost complete on the challenge branch. It only needs a few tweaks now for easier turning. Should be done by tomorrow midnight.(18/06)\
 **Rose:** Tested Tomas' completion code and edited it to make it get to the end.(17/06) Talked with team about a system we could use for our challenge code(18/06)\
 **Ryan:** (19/06) Raise issue with instructions for changing .cpp files. Test challenge branch and discovered that even with tweaking of speeds (turning radius & base speed), the robot having a very large invisible body makes it difficult. (doesn't touch red yet stops as if it does). 
-**Connor:** 
+**Connor:** (19/06)did a final test of completion code, made a framework for challenge code (gets inputs and manipulates until they are almost ready to be used for output)
