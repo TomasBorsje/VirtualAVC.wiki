@@ -72,4 +72,5 @@ Testing challenge code
 [19 June] : Tweaked and tested challenge code multiple times. Robot can pass the first corner and then the first bend, but gets too close to the 2nd bend line to cross around it. Although the robot is not visually touching the line, SFML considers it a collision - possibly due to poor collision detection? ![Collision](https://cdn.discordapp.com/attachments/715037753116721194/723430300214100039/unknown.png) Collision\
 [19 June] : Tweaked robot yet again to make it attempt to center itself in the hallway it is travelling down.
 It seems to do this averagely well but still cannot make the second bend. It is still considered to be colliding with the wall. Changing turn rates, wall detection areas & ratios does not help the robot pass the second bend.
+
 [19 June]: Tested challenge code and it got stuck at the same point as when Tomas tested it.
