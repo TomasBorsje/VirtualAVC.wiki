@@ -61,3 +61,11 @@ important note during the tests when the robot reached the bottom right corner i
 
 possible solution:
 robot often follows the white line parallel but not directly on top of it. if there is a was to make the robot stay more precisely on the line (perhaps increasing how much it turns when not exactly on the line) it will be more centered and will see intersections more accurately instead of a bias towards whatever side
+
+## Challenge Testing
+
+Testing challenge code
+
+### Results
+
+[19 June] : Tested challenge code. It got stuck on the first U bend. So I altered the code a bit and got it going around the first bend and then got stuck on the second.
