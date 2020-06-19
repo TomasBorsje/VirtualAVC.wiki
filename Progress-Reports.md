@@ -24,7 +24,7 @@ Write about your progress for this milestone here.
 **Tomas:** Completion code was almost finished. Will work on it later and merge completion branch.(16/06)\
 **Rose:** Was able to test the core code and it worked for me, tested core code in completion and challenge with no edits to see what happened(15/06) Tested core code some more, the results are on the testing and results page and wrote the first version of the instructions(16/06)\
 **Ryan:** (15/06) started a new branch to test a version that would detect horizontal lines.(16/06) Changed the idea and started work on a local repository of an altered version of the waddle method.
-**Connor:** 
+**Connor:** (19/06) (adding this late) spent time trying alternate solutions for getting the robot through the completion maze in particular attempting to make 90 degree turns
 
 ### Cleanup - Due ~18th June (Project Due Date)
 Write about your progress for this milestone here.
