@@ -68,4 +68,4 @@ Testing challenge code
 
 ### Results
 
-[19 June] : Tested challenge code. It got stuck on the first U bend. So I altered the code a bit and got it going around the first bend and then got stuck on the second.
+[19 June] : Tested challenge code. It got stuck on the first U bend. So I altered the code a bit and got it going around the first bend and then got stuck on the second. It was getting stuck by running into the corner at the top. It now gets stuck going around the bend.
