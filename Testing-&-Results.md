@@ -69,6 +69,6 @@ Testing challenge code
 ### Results
 
 [19 June] : Tested challenge code. It got stuck on the first U bend. So I altered the code a bit and got it going around the first bend and then got stuck on the second. It was getting stuck by running into the corner at the top. It now gets stuck going around the bend.
-[19 June] : Tweaked and tested challenge code multiple times. Robot can pass the first corner and then the first bend, but gets too close to the 2nd bend line to cross around it. Although the robot is not visually touching the line, SFML considers it a collision - possibly due to poor collision detection?\ ![Collision](https://cdn.discordapp.com/attachments/715037753116721194/723430300214100039/unknown.png) Collision\
+[19 June] : Tweaked and tested challenge code multiple times. Robot can pass the first corner and then the first bend, but gets too close to the 2nd bend line to cross around it. Although the robot is not visually touching the line, SFML considers it a collision - possibly due to poor collision detection? ![Collision](https://cdn.discordapp.com/attachments/715037753116721194/723430300214100039/unknown.png) Collision\
 [19 June] : Tweaked robot yet again to make it attempt to center itself in the hallway it is travelling down.
 It seems to do this averagely well but still cannot make the second bend. It is still considered to be colliding with the wall. Changing turn rates, wall detection areas & ratios does not help the robot pass the second bend.
