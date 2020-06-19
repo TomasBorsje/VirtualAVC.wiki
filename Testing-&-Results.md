@@ -34,9 +34,11 @@ In this test case, the robot encounters an obstacle on the course. What happens?
 
 [16 June] : In core when duck is near the white line it is drawn to the white surrounding the duck, making it become stuck.
 
+[19th June] : challenge robot currently gets stuck on its first 180 degree turn in the challenge maze. I tested changing the turning ratio to see if this would solve the issue. default ratio is one motor only turns 0.4 as times as much as the other to turn. I tested values from 0.2 to 0.7. using values 0.2 and 0.3 the robot was able to get around the corner however it would turn far to early into the next corner and would get stuck. using large values such as 0.7 meant the robot would not even complete the turn and would just run into the wall. I think the solution is to implement a recovery method if the robot gets stuck in the same position for multiple cycles. the recovery should make the robot move backwards and then turn left until it finds the left wall?
+
 [17 June] : No obstacles encountered yet for completion. More testing required
 
-## Test Case: Robot starts off the line
+## Test Case: Robot starts off the line 
 
 In this test case, the robot starts moving when it isn't on the white line. What happens?
 
